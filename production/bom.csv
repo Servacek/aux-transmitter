@@ -1,0 +1,8 @@
+﻿Designator,Footprint,Quantity,Value,LCSC Part #
+J1,PinHeader_1x03_P2.54mm_Vertical,1,GAIN SELECT,
+"J2, J3, J4",JST_XH_B2B-XH-AM_1x02_P2.50mm_Vertical,3,TLACIDLO,
+J5,PinHeader_1x03_P2.54mm_Vertical,1,AR SELECT,
+J6,JST_XH_S2B-XH-A_1x02_P2.50mm_Horizontal,1,NAPAJANIE,
+U1,JST_XH_B5B-XH-A_1x05_P2.50mm_Vertical,1,MAX9814,
+U2,GY-PCM5102,1,PCM5102,
+U3,ESP32_38Pin,1,ESP32 CP2102,
